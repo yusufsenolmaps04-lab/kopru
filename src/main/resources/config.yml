@@ -1,0 +1,126 @@
+genel:
+  prefix: "&8[&b&lHizliKopru&8] &r"
+  sadece-gecmis-bitiris-replay: true
+  maksimum-replay-sayisi: 10
+  replay-npc-kullan: true
+
+dunya-ayarlari:
+  lobi-dunyasi: "world"
+  lobi-kar-yagisi: true
+  sabit-gunduz: true
+  ada-hava-durumu-kapali: true
+  canli-dogmasini-engelle: true
+
+giris-ayarlari:
+  sohbeti-temizle: true
+  giris-mesaji:
+    - "&8&m--------------------------------------------------"
+    - "   &b&lHIZLI KOPRU SUNUCUSUNA HOS GELDIN, &f%oyuncu%&b!"
+    - "   &7Eline verilen &dEnder Incisi &7ile etrafta ucabilir,"
+    - "   &7menuden ada secip rekor kirmaya baslayabilirsin!"
+    - "&8&m--------------------------------------------------"
+
+ender-incisi-ucus:
+  aktif: true
+  slot: 4
+  isim: "&d&lUcan Ender Incisi &7(Sag Tikla)"
+  aciklama:
+    - "&7Sag tiklayarak inciyle birlikte"
+    - "&7havada suzul ve lobide eglen!"
+  bekleme-suresi-saniye: 2
+  dusme-hasarini-engelle: true
+  incinin-uzerine-bindir: true
+
+scoreboard:
+  aktif: true
+  baslik: "&b&lHIZLI &f&lKOPRU"
+  satirlar:
+    - "&8&m--------------------"
+    - "&fOyuncu: &a%oyuncu%"
+    - "&fAda: &e%ada%"
+    - " "
+    - "&6&lSENIN SKORLARIN"
+    - "&7Son Bitiris: &b%son_skor%"
+    - "&7Kisisel Rekor: &a%en_iyi_skor%"
+    - "  "
+    - "&7Aktif Oyuncu: &f%aktif_oyuncu%"
+    - "&8&m--------------------"
+    - "&eplay.sunucun.com"
+
+menuler:
+  ana-menu:
+    baslik: "&8&l» &b&lHizli Kopru &8| &7Ana Menu"
+    boyut: 27
+    doldurma-esyasi: "GRAY_STAINED_GLASS_PANE"
+    ogeler:
+      ada-sec:
+        slot: 11
+        materyal: "GRASS_BLOCK"
+        isim: "&a&lAdalara Isinlan"
+        aciklama:
+          - "&7Bos bir ada secerek hemen"
+          - "&7kopru antrenmanina basla!"
+          - ""
+          - "&e▶ Tikla ve adalari gor"
+      replay-izle:
+        slot: 13
+        materyal: "PLAYER_HEAD"
+        isim: "&d&lGecmis Bitiris Replayleri"
+        aciklama:
+          - "&7Sadece tamamlanan gercek"
+          - "&7kosularin tekrarini izle!"
+          - ""
+          - "&e▶ Tikla ve replay sec"
+      blok-sec:
+        slot: 15
+        materyal: "SANDSTONE"
+        isim: "&6&lBlok Gorunumu Sec"
+        aciklama:
+          - "&7Kopru kurarken kullanacagin"
+          - "&7blok turunu ozellestir."
+          - ""
+          - "&e▶ Tikla ve blok degistir"
+
+  replay-menu:
+    baslik: "&8&l» &d&lGecmis Bitiris Replayleri"
+    boyut: 36
+    doldurma-esyasi: "BLACK_STAINED_GLASS_PANE"
+    ogeler:
+      geri-don:
+        slot: 31
+        materyal: "BARRIER"
+        isim: "&c&lGeri Don"
+        aciklama:
+          - "&7Ana menuye geri doner."
+
+  blok-menu:
+    baslik: "&8&l» &6&lBlok Secimi"
+    boyut: 27
+    doldurma-esyasi: "GRAY_STAINED_GLASS_PANE"
+    secenekler:
+      kumtasi:
+        slot: 11
+        materyal: "SANDSTONE"
+        isim: "&e&lKlasik Kumtasi"
+        aciklama:
+          - "&7Turnuva standardi blok."
+      beyaz-yun:
+        slot: 13
+        materyal: "WHITE_WOOL"
+        isim: "&f&lBeyaz Yun"
+        aciklama:
+          - "&7Hafif ve akici gorunum."
+      prizmarin:
+        slot: 15
+        materyal: "PRISMARINE_BRICKS"
+        isim: "&b&lPrizmarin Tuglasi"
+        aciklama:
+          - "&7Sik ve modern tasarim."
+
+mesajlar:
+  ada-dolu-uyarisi-iptal: true
+  replay-basladi: "&a%oyuncu% &7adli oyuncunun &e%sure% sn &7suren bitiris replayi oynatiliyor..."
+  replay-bitti: "&7Replay sona erdi."
+  replay-yok: "&cHenuz tamamlanmis bir bitiris kaydi bulunmuyor!"
+  lobi-ayarlandi: "&aLobi noktasi basariyla kaydedildi!"
+  blok-secildi: "&aBlok gorunumu &e%blok% &aolarak guncellendi!"

@@ -1,0 +1,13 @@
+name: HizliKopru
+version: 2.0.0
+main: me.kopru.HizliKopru
+api-version: 1.13
+softdepend: [Citizens, ProtocolLib]
+description: Gelismis Hizli Kopru (FastBridge) Eklentisi
+commands:
+  kopru:
+    description: HizliKopru ana komutu
+    aliases: [fastbridge, hk, fb]
+  setlobby:
+    description: Lobi noktasini belirler
+    permission: hizlikopru.admin
