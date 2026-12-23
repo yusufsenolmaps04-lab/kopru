@@ -599,7 +599,7 @@ public class HizliKopru extends JavaPlugin implements Listener, CommandExecutor 
                         }
                     } else if (fallbackActor != null) {
                         fallbackActor.teleport(loc);
-                        fallbackActor.setSneaking(f.sneaking);
+                        fallbackActor.setHeadPose(new org.bukkit.util.EulerAngle(Math.toRadians(f.pitch), 0, 0));
                     }
                 }
             }
